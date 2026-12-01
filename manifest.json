@@ -16,14 +16,12 @@
     "Today: your figures as a strip with the budget as a bar, the lists over two columns, one plus for the quick actions, and on a Mac the Learning routine from your vault"
   ],
   "mac": {
-    "version": "0.64.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.64.0/Slate.dmg",
+    "version": "0.65.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.65.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "The sidebar is only as wide as your longest Open link, so the tabs run no further than they need, and Notes no longer shows a count",
-      "Dark mode is a step lighter, the same greys as the iPhone apps",
-      "Today: your figures as a strip with the budget as a bar under them, the lists over two columns with room for every task, and one plus for the quick actions",
-      "On a Mac, Slate now reads your vault, so the Learning routine shows on Today and syncs to your phone"
+      "Mark a subscription or one-off Private in its Edit tray, and the Hide private subscriptions switch in Settings, Appearance, Spend takes every private row off Spend, Today, Income, search, reminders and the assistant, totals included, until you switch it back",
+      "The Private mark travels with the row to your other computer; the switch is per computer"
     ]
   }
 }
