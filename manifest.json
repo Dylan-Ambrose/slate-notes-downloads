@@ -15,12 +15,12 @@
     "- The Private mark travels with the row to your other computer; the switch is per computer"
   ],
   "mac": {
-    "version": "0.65.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.65.0/Slate.dmg",
+    "version": "0.66.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.66.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Mark a subscription or one-off Private in its Edit tray, and the Hide private subscriptions switch in Settings, Appearance, Spend takes every private row off Spend, Today, Income, search, reminders and the assistant, totals included, until you switch it back",
-      "The Private mark travels with the row to your other computer; the switch is per computer"
+      "A logged payment can be marked private from its own row: Hide beside Delete marks it and a quiet private tag appears, Show unmarks it",
+      "The Hide private subscriptions switch in Settings now takes marked payments off Logged, the Spent line and the budget too, and the mark travels with the payment to your other computer"
     ]
   }
 }
