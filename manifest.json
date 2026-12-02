@@ -4,15 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.66.0",
+  "version": "0.67.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.66.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.67.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "- A logged payment can be marked private from its own row: Hide beside Delete marks it and a quiet private tag appears, Show unmarks it",
-    "- The Hide private subscriptions switch in Settings now takes marked payments off Logged, the Spent line and the budget too, and the mark travels with the payment to your other computer"
+    "Subscription logos that had gone missing on the Mac and the phone are back: the links stored for them had expired, every row now keeps a lasting one and mends itself on launch"
   ],
   "mac": {
     "version": "0.67.0",
