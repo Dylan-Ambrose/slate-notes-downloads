@@ -4,15 +4,15 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.69.0",
+  "version": "0.70.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.69.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.70.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Accounts: a new tab that shows your real bank payments beside the subscriptions you track.",
-    "Import an HSBC statement (CSV) and each payment lines up with the subscription it pays, or you assign it by hand."
+    "Accounts: fold an account away to tidy the list, or filter its payments to just your subscriptions or just the ones you have not assigned yet.",
+    "Smart filters: any shop that shows up more than once in your statement becomes its own one-tap filter, with a running total for the month."
   ],
   "mac": {
     "version": "0.70.0",
