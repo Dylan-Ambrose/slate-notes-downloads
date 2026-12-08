@@ -14,11 +14,12 @@
     "Subscription logos that had gone missing on the Mac and the phone are back: the links stored for them had expired, every row now keeps a lasting one and mends itself on launch"
   ],
   "mac": {
-    "version": "0.67.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.67.0/Slate.dmg",
+    "version": "0.68.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.68.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Subscription logos that had gone missing on the Mac and the phone are back: the links stored for them had expired, every row now keeps a lasting one and mends itself on launch"
+      "Your subscriptions now split into Personal and Business, each with its own monthly total, so you can see at a glance what each side of your spending costs.",
+      "Pick the section when you add or edit a subscription."
     ]
   }
 }
