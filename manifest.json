@@ -15,11 +15,11 @@
     "Search now sits at the top of the sidebar, Today greets you by name with the date beside it, and Horizon blue is Slate's one accent."
   ],
   "mac": {
-    "version": "0.71.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.71.0/Slate.dmg",
+    "version": "0.72.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.72.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "A new look: warm stone in light and a warm charcoal in dark, Synonym for writing and Mona Sans for note titles."
+      "With no notes yet, the window says so and offers New note."
     ]
   }
 }
