@@ -4,15 +4,15 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.71.0",
+  "version": "0.72.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.71.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.72.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "A new look: warm stone in light and a warm charcoal in dark, Synonym for everything you read and Mona Sans for headings and figures.",
-    "Search now sits at the top of the sidebar, Today greets you by name with the date beside it, and Horizon blue is Slate's one accent."
+    "Empty pages now say what goes there: a title, one line and one button, and Today's columns do the same.",
+    "Settings is one centred page with plain tabs and labelled groups, and Account ends with Sign out and Delete account."
   ],
   "mac": {
     "version": "0.72.0",
