@@ -16,11 +16,11 @@
     "Company lists when Corporation Tax is due and the records to keep."
   ],
   "mac": {
-    "version": "0.73.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.73.0/Slate.dmg",
+    "version": "0.74.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.74.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Slate Notes is set in Inter, with new icons and buttons."
+      "Slate Notes has folder tabs again: the open note's tab flows into the page, raised on a soft shadow."
     ]
   }
 }
