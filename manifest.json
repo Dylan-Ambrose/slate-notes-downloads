@@ -4,17 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.74.0",
+  "version": "0.74.1",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.74.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.74.1/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Slate Notes has folder tabs again: the open note's tab flows into the page, raised on a soft shadow.",
-    "Today lists one section a row, with Today and Suggested in a pill switch, and the greeting's letters are no longer clipped.",
-    "The notes list slides when it folds, and in full screen on a Mac the sidebar button sits at the far left.",
-    "Company's confirmation statement date now matches Companies House's own, a day earlier than before."
+    "Settings drops in and stops, with no bounce."
   ],
   "mac": {
     "version": "0.74.1",
