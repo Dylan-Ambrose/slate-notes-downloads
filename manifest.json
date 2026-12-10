@@ -15,11 +15,11 @@
     "Settings is one centred page with plain tabs and labelled groups, and Account ends with Sign out and Delete account."
   ],
   "mac": {
-    "version": "0.72.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.72.0/Slate.dmg",
+    "version": "0.73.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.73.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "With no notes yet, the window says so and offers New note."
+      "Slate Notes is set in Inter, with new icons and buttons."
     ]
   }
 }
