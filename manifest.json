@@ -18,15 +18,11 @@
     "Money's charts and totals can stay blurred until Touch ID or Windows Hello, and the email under your name can be hidden."
   ],
   "mac": {
-    "version": "0.78.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.0/Slate.dmg",
+    "version": "0.78.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Your company sits at the foot of the sidebar with its logo or wordmark, and Settings has an Organisation page for the logo, the wordmark, your role and how the company type shows.",
-      "The setup finds your company's own logo from its website, and lets you upload one when it cannot.",
-      "Today shows at most five tasks, all in view, with Reroll tasks and an AI weighting setting for how much is handed to your assistant.",
-      "Today's quick row can clock you in and out of Lungo, play or pause Spotify, and open Finder.",
-      "Money's charts and totals can stay blurred until Touch ID or Windows Hello, and the email under your name can be hidden."
+      "Ergo is no longer part of Slate: the assistant stops looking for your plan in Ergo, and nothing in Slate reads or changes Ergo's files."
     ]
   }
 }
