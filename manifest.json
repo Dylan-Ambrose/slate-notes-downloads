@@ -4,15 +4,17 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.75.1",
+  "version": "0.76.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.75.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.76.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Slate and Slate Notes open again on Windows for everyone who switched on crash reports",
-    "A web link on a line of its own shows as its card in a note"
+    "Payments can log themselves on the day they fall due, and Spend lists anything overdue with Mark paid.",
+    "Settle sets a step on Today aside without ticking it, and the day shows five steps at a time.",
+    "A tick on Today lands on the row you clicked.",
+    "Suggested sits in three columns, and Settings can run the setup again and shows which keys are saved."
   ],
   "mac": {
     "version": "0.76.0",
