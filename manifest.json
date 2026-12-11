@@ -14,11 +14,11 @@
     "Settings drops in and stops, with no bounce."
   ],
   "mac": {
-    "version": "0.74.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.74.1/Slate.dmg",
+    "version": "0.74.2",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.74.2/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Settings drops in and stops, with no bounce."
+      "The Work tab keeps Workspace and Roadmaps; the Apps page has gone."
     ]
   }
 }
