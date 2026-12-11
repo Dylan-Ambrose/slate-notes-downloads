@@ -14,11 +14,13 @@
     "The Work tab keeps Workspace and Roadmaps; the Apps page has gone."
   ],
   "mac": {
-    "version": "0.74.2",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.74.2/Slate.dmg",
+    "version": "0.75.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.75.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "The Work tab keeps Workspace and Roadmaps; the Apps page has gone."
+      "Today is the new home: the day in rows, a brief for the step in hand that one click hands to an assistant, and an ask box at the foot.",
+      "A first-run setup finds your company at Companies House and fills in its dates, one question a screen.",
+      "Company logos show without a Brandfetch key of your own, and the accounts date moves on each year instead of showing as overdue."
     ]
   }
 }
