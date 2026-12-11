@@ -17,15 +17,14 @@
     "Ticked items stay grey without a line through them, and the note's assistant button is bigger."
   ],
   "mac": {
-    "version": "0.76.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.76.1/Slate.dmg",
+    "version": "0.77.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.77.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Saved keys stay inside Slate: Settings is told only the last four characters it shows.",
-      "Payments can log themselves on the day they fall due, and Spend lists anything overdue with Mark paid.",
-      "Settle sets a step on Today aside without ticking it, and the day shows five steps at a time.",
-      "A tick on Today lands on the row you clicked.",
-      "Suggested sits in three columns, and Settings can run the setup again and shows which keys are saved."
+      "Typing in a note no longer lifts the page above the sidebar, and moving to another page brings the bars back.",
+      "The sync line says Syncing as soon as a note is saved, and the change goes up within the minute.",
+      "Folders in the notes list fold away from the arrow beside their name.",
+      "Ticked items stay grey without a line through them, and the note's assistant button is bigger."
     ]
   }
 }
