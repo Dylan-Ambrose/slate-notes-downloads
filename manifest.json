@@ -17,10 +17,11 @@
     "Suggested sits in three columns, and Settings can run the setup again and shows which keys are saved."
   ],
   "mac": {
-    "version": "0.76.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.76.0/Slate.dmg",
+    "version": "0.76.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.76.1/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
+      "Saved keys stay inside Slate: Settings is told only the last four characters it shows.",
       "Payments can log themselves on the day they fall due, and Spend lists anything overdue with Mark paid.",
       "Settle sets a step on Today aside without ticking it, and the day shows five steps at a time.",
       "A tick on Today lands on the row you clicked.",
