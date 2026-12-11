@@ -15,13 +15,14 @@
     "A web link on a line of its own shows as its card in a note"
   ],
   "mac": {
-    "version": "0.75.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.75.0/Slate.dmg",
+    "version": "0.76.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.76.0/Slate.dmg",
     "install_check_path": "/Applications/Slate Notes.app",
     "notes": [
-      "Today is the new home: the day in rows, a brief for the step in hand that one click hands to an assistant, and an ask box at the foot.",
-      "A first-run setup finds your company at Companies House and fills in its dates, one question a screen.",
-      "Company logos show without a Brandfetch key of your own, and the accounts date moves on each year instead of showing as overdue."
+      "Payments can log themselves on the day they fall due, and Spend lists anything overdue with Mark paid.",
+      "Settle sets a step on Today aside without ticking it, and the day shows five steps at a time.",
+      "A tick on Today lands on the row you clicked.",
+      "Suggested sits in three columns, and Settings can run the setup again and shows which keys are saved."
     ]
   }
 }
