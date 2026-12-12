@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.78.2",
+  "version": "0.78.3",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.78.2/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.78.3/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The assistant has a new face: a small pebble that blinks, breathes and changes its eyes with its mood. While it thinks, a comet loops round it. With Reduce Motion on, it holds still."
+    "The assistant is bigger and livelier: now and then it looks around, winks, hops or squishes while it waits. The pebble now stands in for the old S logo everywhere, and Slate and Slate Notes have new icons."
   ],
   "mac": {
     "version": "0.78.1",
