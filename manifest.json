@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.78.4",
+  "version": "0.78.5",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.78.4/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.78.5/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The setup has the pebble beside each question. Connect an assistant and it drops in among the circles and spins round in 3D with rings orbiting it. Its eyes now follow your pointer everywhere, and the corner logo is gone from the setup."
+    "The assistant's pebble is much bigger in the chat and on the notes page, and the spin when you connect an assistant is cleaner."
   ],
   "mac": {
     "version": "0.78.1",
