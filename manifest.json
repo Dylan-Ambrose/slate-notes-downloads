@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.84.0",
+  "version": "0.85.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.84.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.85.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The send button turns into a red stop button while the assistant works, and shows the time after ten seconds. Copy is an icon. Notes shimmer on every save. Reorder the quick row, Open links, assistants and tabs in Settings, Ordering. Roadmaps have five levels."
+    "Today's Mark done, Set percent and Settle are icons on the same line as Copy. A live app on Ship can take a goal, shown as how far along it is, like \u00a3120 of \u00a31,000 a month."
   ],
   "mac": {
     "version": "0.78.1",
