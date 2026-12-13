@@ -4,17 +4,18 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.80.0",
+  "version": "0.81.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.80.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.81.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Every setting now syncs across your computers and phone.",
-    "T3 Code can be picked as your assistant.",
-    "On Windows, Today's quick row finds your browser and your assistant's app.",
-    "Working towards on Today opens Roadmaps."
+    "Ship: a new tab showing where each app is on its way to the App Store.",
+    "Review boards: pin numbered comments on pictures and send them to your assistant.",
+    "Today: set a percent on a step, fold sections, and choose what Today shows.",
+    "Notes: drag a note between folders with Undo, copy buttons, and new code blocks.",
+    "The assistant chat and the Accounts page have a fresh look."
   ],
   "mac": {
     "version": "0.78.1",
