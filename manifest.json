@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.86.0",
+  "version": "0.86.1",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.86.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.86.1/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Workspace opens on three suggested boards, one for each of your apps, beside a research board and templates. Send a note or an assistant reply to a board. Pin a board to Today."
+    "T3 Code connects from Settings without a terminal, and says why when it cannot. Today's line runs on between sections. Lungo stays signed in. Workspace templates start with cards."
   ],
   "mac": {
     "version": "0.78.1",
