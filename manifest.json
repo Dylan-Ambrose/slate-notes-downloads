@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.90.1",
+  "version": "0.91.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.90.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.91.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Fixes from review: undoing Ask instead no longer leaves a task twice, answer buttons pick the right task, Move to tomorrow never loses a task, \"Order 10 markers\" stays as typed, a brief is attached only for the client you name, and the Ship project picker looks right again."
+    "Accounts can connect a bank and keep its payments up to date on their own, for the accounts it is turned on for. Statement import stays as before."
   ],
   "mac": {
     "version": "0.78.1",
