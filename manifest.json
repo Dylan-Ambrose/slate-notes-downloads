@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.92.0",
+  "version": "0.92.1",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.92.0/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.92.1/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "The assistant names the task each answer acts on, and shows you again anything that changed before it sends. Moving, ticking and adding tasks now finish whole or repair themselves on the next open. Ship never suggests submitting a build a crash could belong to."
+    "Fixes from the round 12 review: the right client's brief on every draft, Today keeps your task in view and never doubles one, Ship stops advising a submit when crash data is missing, and clearer Retry, Stop and Storage messages."
   ],
   "mac": {
     "version": "0.78.1",
