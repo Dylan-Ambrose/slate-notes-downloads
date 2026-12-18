@@ -4,14 +4,14 @@
   "parent": "slate",
   "exe": "SlateNotes.exe",
   "listed": false,
-  "version": "0.93.1",
+  "version": "0.94.0",
   "description": "Slate's notes in a small window of their own, installed and updated separately from Slate.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.93.1/SlateNotes-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-notes-downloads/releases/download/v0.94.0/SlateNotes-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Slate Notes\\SlateNotes.exe",
   "data_format": 1,
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-notes-downloads/main/icon.png",
   "notes": [
-    "Fixes from the round 13 review: the assistant never attaches another client's brief, a task moved or undone around midnight lands once on the right day, Ship holds its advice when Apple history is incomplete, and a note that fails to open offers Try again."
+    "Buttons say what they do and keep to one line, the day rolls over cleanly at midnight, Suggested names its list plainly, and More below and More above sit where the hidden tasks are."
   ],
   "mac": {
     "version": "0.78.1",
